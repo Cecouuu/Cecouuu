@@ -9,11 +9,7 @@ Hello, I'm <i><b>Tsvetoslav</b></i><br><br>Aspiring web developer interested in 
 - React fundamentals
 
 # 🕰️ Future learnings:<br>
-- Laravel (basics)<br>
-- React<br>
-- PHP fundamentals <br>
 - MySQL<br>
-- PHP OOP<br>
 - Tailwind CSS framework.<br>
 
 # 💡 Projects:<br>
